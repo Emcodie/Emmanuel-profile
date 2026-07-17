@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -11,12 +11,19 @@
       sizes="32x32"
       href="./images/WhatsApp4.jpeg"
     />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
 
     <title>Emmanuel's profile</title>
 
     <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
     <style>
-      @import url(https://fonts.google.com/specimen/Inter);
       * {
         margin: 0;
         padding: 0;
@@ -24,7 +31,7 @@
       }
       body {
         background-color: hsl(0, 0%, 8%);
-        font-family: sans-serif;
+        font-family: "Inter", sans-serif;
         font-weight: 400;
       }
 
@@ -46,8 +53,9 @@
         top: -20px;
         margin-bottom: -10px;
       }
-      h1 {
-        font-family: "inter";
+      h1,
+      span {
+        font-family: "Inter", sans-serif;
         color: #fff;
         font-weight: 700;
       }
@@ -66,39 +74,52 @@
         font-weight: 550;
       }
 
-      ul li a {
-        color: #fff;
-        text-decoration: none;
-        margin: 3px;
+     ul {
+  padding: 0;
+}
 
-        display: flex;
-        align-items: center;
-        flex-direction: column;
-      }
-      ul li {
-        padding: 0.2rem;
-        margin: 10px;
-        margin-bottom: 16px;
-        border-radius: 5px;
-        list-style: none;
-        background-color: hsl(0, 0%, 20%);
-      }
-      ul li:hover {
-        background-color: hsl(75, 94%, 57%);
-        transition: 1s ease;
-        color: black;
-      }
-      a {
-        font-size: 16px;
-        font-weight: 500;
-        outline: none;
-      }
-      .btn > ul > li > a:hover {
-        color: black;
-        font-weight: 700;
-        font-size: 18px;
-        transition: 0.5s ease;
-      }
+ul li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  list-style: none;
+  background-color: hsl(0, 0%, 20%);
+  transition: all 0.3s ease;
+}
+
+ul li i {
+ 
+  color: hsl(75, 94%, 57%);
+  font-size: 22px;
+  width: 30px;
+  margin-right: 12px;
+
+  text-align: center;
+}
+
+ul li a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+ul li:hover {
+  background-color: hsl(75, 94%, 57%);
+  transform: translateY(-2px);
+}
+
+ul li:hover i,
+ul li:hover a {
+  color: #000;
+}
       .text {
         display: flex;
         flex-direction: column;
@@ -122,17 +143,10 @@
         }
       }
 
-      .attribution {
-        font-size: 11px;
-        text-align: center;
-      }
-      .attribution a {
-        color: hsl(228, 45%, 44%);
-        text-decoration: none;
-      }
-      span {
-        color: hsl(0, 0%, 70%);
-        font-size: 14px;
+
+      span:hover {
+        color: hsl(75, 94%, 57%);
+        transition: 0.5s ease-in-out;
       }
     </style>
   </head>
@@ -140,33 +154,28 @@
     <div class="container">
       <div class="text">
         <img src="./images/WhatsApp4.jpeg" width="100px" />
-        <h1>Ekeh Emmanuel</h1>
+        <h1>Ekeh <span>Emma</span>nuel</h1>
 
-        <h2>Owerri,Imo State, Nigeria</h2>
+        <h2>Owerri, Imo State, Nigeria.</h2>
         <p>"Front-end developer and avid reader."</p>
       </div>
       <div class="btn">
         <ul>
-          <li><a href="https://github.com/Emcodie">GitHub</a></li>
+          <li><a href="https://github.com/Emcodie"><i class="fa-brands fa-github"></i>GitHub</a></li>
           <li>
+            
             <a
               href="https://www.linkedin.com/in/ekeh-emmanuel-09647a309?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-              >LinkedIn</a
+              ><i class="fa-brands fa-linkedin"></i>LinkedIn</a
             >
           </li>
-          <li><a href="https://wa.me/09034129641">WhatsApp</a></li>
-          <li><a href="https://web.facebook.com/DubemZim">Facebook</a></li>
-          <li><a href="https://t.me/Emcodie">Telegram</a></li>
-          <li><a href="mailto:ekehemmanuel552@gmail.com">Email</a></li>
+          <li><a href="https://wa.me/2349034129641"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a></li>
+          <li><a href="https://web.facebook.com/DubemZim"><i class="fa-brands fa-facebook"></i>Facebook</a></li>
+          <li><a href="https://t.me/Emcodie"><i class="fa-brands fa-telegram"></i>Telegram</a></li>
+          <li><a href="mailto:ekehemmanuel552@gmail.com"><i class="fa-regular fa-envelope"></i>Email</a></li>
         </ul>
       </div>
 
-      <!-- <div class="attribution">
-        <span>Challenge by</span>
-        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
-          >Frontend Mentor</a
-        >. <span>Coded by</span> <a href="t.me/Emcodie">Emcodie</a>.
-      </div> -->
     </div>
   </body>
 </html>
